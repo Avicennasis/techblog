@@ -22,7 +22,7 @@ Think that data will be consumed by mobile devices. And if you live in a perfect
 
 Yes, app should be stupid, app should know NO business logic at all!
 
-Your business is not static, it changes often. Think of your app as a stupid display and have as much as possible all logic on your API. Changes should be as much transparent as possible for the users, with no need to update the app.
+Your business is not static, it changes often. Think of your app as a stupid display and have as much as possible all logic on your API. Changes should be as transparent as possible for the users, with no need to update the app.
 
 API deploys are instant while on apps might never happen.
 
